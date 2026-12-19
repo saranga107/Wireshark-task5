@@ -1,0 +1,12 @@
+   11 4.065895915 192.168.91.135 → 192.168.91.2 DNS 71 Standard query 0xfddd A example.com
+   12 4.069157448 192.168.91.2 → 192.168.91.135 DNS 103 Standard query response 0xfddd A example.com A 104.20.23.154 A 172.66.147.243
+   13 4.071772475 192.168.91.135 → 192.168.91.2 DNS 71 Standard query 0x18eb AAAA example.com
+   14 4.088713948 192.168.91.2 → 192.168.91.135 DNS 99 Standard query response 0x18eb AAAA example.com AAAA 2606:4700:9645:72db:f2ef:b63:ef6b:ff98
+   15 4.113453301 192.168.91.135 → 192.168.91.2 DNS 72 Standard query 0xb041 A neverssl.com
+   16 4.113590102 192.168.91.135 → 192.168.91.2 DNS 72 Standard query 0x3ff0 AAAA neverssl.com
+   17 4.118168849 192.168.91.2 → 192.168.91.135 DNS 100 Standard query response 0x3ff0 AAAA neverssl.com AAAA 2600:1f14:1b8:2701:bd36:3146:837f:6f81
+   18 4.126706136 192.168.91.2 → 192.168.91.135 DNS 88 Standard query response 0xb041 A neverssl.com A 100.20.100.155
+   28 4.743646735 192.168.91.135 → 192.168.91.2 DNS 71 Standard query 0xbd24 A example.com
+   29 4.743748036 192.168.91.135 → 192.168.91.2 DNS 71 Standard query 0x6ccc AAAA example.com
+   30 4.749289893 192.168.91.2 → 192.168.91.135 DNS 103 Standard query response 0xbd24 A example.com A 172.66.147.243 A 104.20.23.154
+   31 4.749296293 192.168.91.2 → 192.168.91.135 DNS 99 Standard query response 0x6ccc AAAA example.com AAAA 2606:4700:9645:72db:f2ef:b63:ef6b:ff98
